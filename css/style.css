@@ -1,0 +1,193 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+/* start navebar home section */
+
+.nav-home{
+    display: flex;
+    align-items: center;
+    justify-content:space-evenly;
+    height: 70px;
+}
+
+.nav-home img{
+    width: 100px;
+}
+
+.nav-home a{
+    text-decoration: none;
+    color: #fff;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 19px;
+    margin-left: 30px;
+    letter-spacing: 1px;
+}
+.nav-home button{
+    padding: 10px 20px;
+    background-color: #ff7a5f;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+
+}
+
+/* end navebar home section */
+
+
+/* start header home section */
+
+.header-home{
+    background-image: url(../img/download.jpg);
+    height: 570px;
+    background-size: cover;
+    background-position: top;
+}
+
+.header-home p{
+    color: #fff;
+    background-color: rgba(54, 172, 125, 0.7);
+    width: 300px;
+    height: 270px;
+    font-size: 40px;
+    position: absolute;
+    top: 20%;
+    left: 20%;
+    border-radius: 20px;
+    padding: 30px 80px 30px 20px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+/* end header home section */
+
+
+/* start school home section */
+
+.school-home h2{
+    text-align: center;
+    margin-top: 50px;
+    font-family: monospace;
+    margin-bottom: 15px;
+    font-size: 24px;
+}
+
+.school-home hr{
+    background-color: red;
+    width: 160px;
+    height: 4px;
+    margin: auto;
+    border: none;
+    margin-bottom: 80px;
+}
+
+.school-content{
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+}
+
+.school-home img{
+    width: 30%;
+}
+
+.school-container-content{
+    width: 40%;
+}
+
+/* end school home section */
+
+
+/* start touch home section */
+
+.touch-home{
+    height: 650px;
+    background: url(../img/Path\ 62.png) ,url(../img/i-love-my-job-so-much_329181-2178.png); 
+    background-size: cover;
+    padding-top: 100px;
+    margin-top: 50px;
+}
+
+.touch-home h2{
+text-align: center;
+font-family: Georgia, 'Times New Roman', Times, serif;
+color: #fff;
+font-size: 30px;
+}
+
+.touch-content{
+    display: flex;
+    justify-content: space-evenly;
+}
+
+.touch-container-content{
+    width: 15%;
+    margin-top: 90px;
+    background-color: #fff;
+    padding: 25px;
+    border-radius: 7px;
+}
+
+.touch-container-content img{
+    width: 100%;
+}
+
+.touch-container-content h4{
+    margin-top: 20px;
+    margin-bottom: 15px;
+    font-size: 16px;
+    font-family: cursive;
+    color: #62a3ac;
+}
+
+.touch-container-content p{
+    text-align: center;
+}
+
+/* end touch home section */
+
+
+
+/* start footer home section */
+
+.footer-home{
+background-color: #0f7b65;
+margin-top: 100px;
+border-radius: 200px 200px 0px 0px;
+padding: 100px;
+color: #fff;
+display: flex;
+justify-content: space-evenly;
+padding-bottom: 100px;
+}
+
+.footer-content{
+    width: 15%;
+}
+
+.footer-content:nth-of-type(1){
+    width: 40%;
+    text-align: center;
+    margin-top: 35px;
+}
+
+.footer-content h2{
+    margin-bottom: 15px;
+    font-size: 30px;
+}
+
+.footer-content h4{
+    color: #ff7a5f;
+    font-size: 25px;
+    padding-bottom: 15px;
+}
+
+.footer-content a{
+    display: block;
+    text-decoration: none;
+    color: #fff;
+    margin-top: 15px;
+}
+
+/* end footer home section */
